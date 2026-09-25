@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.liferader.cn/sitemap.xml
